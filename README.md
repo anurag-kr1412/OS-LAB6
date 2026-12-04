@@ -5,7 +5,7 @@ This C program implements the Worst Fit memory allocation technique. It allocate
 
 ## Screenshot
 
-![Worst Fit Output](screenshots/output.png)
+![Worst Fit Output](screenshots/1.png)
 
 ## Result
 Successfully implemented Worst Fit Memory Allocation in C.
